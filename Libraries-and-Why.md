@@ -16,12 +16,12 @@
   - Good at handling transactions, aliases
 
 ## Logger
-- zap
+- [zap](https://github.com/uber-go/zap)
   - built and maintained by Uber
   - other alternatives are Zerolog and slog (no particular preference)
 
 ## Validation
-- gookit/validate
+- [gookit/validate](https://github.com/gookit/validate#built-in-validators)
   - can choose not to use struct tags
   - can validate all fields instead of stopping on first
   - easy to add custom validation with custom messages
