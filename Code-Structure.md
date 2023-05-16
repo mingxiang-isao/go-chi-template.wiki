@@ -3,7 +3,7 @@
   - **providers** 
     - providers for app dependencies that can possibly be mocked
 - **db** 
-  - `folder for DB related code`
+  - folder for DB related code
   - **migrations** 
     - stores all migrations, 
     - migration files are initialized via migration CLI command to generate timestamp, files are raw SQL
