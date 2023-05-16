@@ -32,3 +32,20 @@
 - [go-txdb](https://github.com/DATA-DOG/go-txdb)
   - maintained by Datadog
   - wraps each test in a transaction
+
+## Dev Tooling
+
+- [oapi-codegen](https://github.com/deepmap/oapi-codegen)
+  - codegen tool to generate client and server code from an OpenAPI spec
+- [impl](https://github.com/josharian/impl)
+  - codegen tool to fill in method stubs
+- [goimports](https://cs.opensource.google/go/x/tools)
+  - formatting tool to sort and remove unused imports
+- [golines](https://github.com/segmentio/golines)
+  - formatting tool to split lines when they exceed a certain length
+- delve
+  - standard Golang debugger adapter
+- gopls
+  - standard Golang language server
+- cover
+  - standard Golang tool for measuring code coverage
